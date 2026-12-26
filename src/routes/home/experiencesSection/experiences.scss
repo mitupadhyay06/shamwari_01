@@ -1,0 +1,129 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.experiences {
+  position: relative;
+  margin-bottom: 100px;
+  margin-top: 100px;
+  .experiences-container {
+    max-width: 1902px;
+    padding: 0 60px;
+    margin: 0 auto;
+    .columns {
+      display: flex;
+      .columns-left {
+        margin-top: 50px;
+        margin-right: 70px;
+        width: 450px;
+        position: relative;
+        .left-columns {
+          position: sticky;
+          top: 110px;
+          background: $color--brand-eight;
+          padding: 30px;
+          p {
+            color: $voyager-color--brand-five;
+            font-size: 18px;
+            font-weight: 400;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            font-family: "Open Sans", sans-serif;
+          }
+          h2 {
+            font-family: "Crimson Text", serif;
+            color: $voyager-color--brand-five;
+            font-size: 34px;
+            font-weight: 400;
+            line-height: 45px;
+            margin-bottom: 30px;
+          }
+          .inside-para {
+            p {
+              color: $voyager-color--brand-five;
+              font-size: 16px;
+              font-weight: 400;
+              letter-spacing: 0.32px;
+              line-height: 30px;
+              text-transform: none;
+            }
+          }
+          .btn {
+            margin-top: 40px;
+            display: flex;
+            align-items: center;
+            .btn-content {
+              a {
+                background-color: $color--brand-nine;
+                color: $voyager-color--brand-one;
+                cursor: pointer;
+                font-family: "Crimson Text", serif;
+                font-size: 20px;
+                font-style: italic;
+                font-weight: 600;
+                letter-spacing: 0.8px;
+                line-height: 40px;
+                padding: 10px 30px;
+                text-transform: capitalize;
+                transition: 0.3s ease-in-out;
+                &:hover {
+                  background: $voyager-color--brand-four;
+                  color: $voyager-color--brand-five;
+                }
+              }
+            }
+          }
+        }
+      }
+      .columns-right {
+        width: 624px;
+        .right-columns {
+          display: flex;
+          justify-content: center;
+          .images-container {
+            display: grid;
+            gap: 30px;
+            grid-template-columns: 1fr;
+            .one-img {
+              img {
+                max-height: 440px;
+                max-width: 400px;
+                width: 100%;
+                height: auto;
+                margin: 0 auto;
+              }
+            }
+            .two-img {
+              display: grid;
+              grid-template-columns: repeat(2, 1fr);
+              gap: 30px;
+              .img1 {
+                height: 100vh;
+                max-height: 250px;
+                max-width: 250px;
+                width: 100%;
+              }
+              .img2 {
+                height: 100vh;
+                max-height: 180px;
+                max-width: 288px;
+                width: 100%;
+              }
+            }
+          }
+        }
+      }
+      .lion-img {
+        background-image: url(../../../assets/images/lion.webp);
+        position: absolute;
+        bottom: 0;
+        left: 10px;
+        width: 150px;
+        height: 195px;
+        background-size: contain;
+        background-repeat: no-repeat;
+      }
+    }
+  }
+}

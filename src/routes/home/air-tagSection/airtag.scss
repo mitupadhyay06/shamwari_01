@@ -1,0 +1,39 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+.header-air-tag {
+  position: fixed;
+  top: 210px;
+  transform: translatex(160px);
+  width: 240px;
+  transition: 0.3s ease-in-out;
+  opacity: 1;
+  right: 0;
+  background: $voyager-color--air-tag;
+  z-index: 9;
+  a {
+    gap: 20px;
+    align-items: center;
+    color: $voyager-color--brand-one;
+    display: flex;
+    justify-content: center;
+    padding: 15px 20px;
+    img {
+      height: 42px;
+      max-width: 42px;
+    }
+    span {
+      line-height: 21px;
+      font-size: 17px;
+      font-weight: 400;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: $voyager-color--brand-one;
+    }
+  }
+}
+.header-air-tag:hover {
+  width: 240px;
+  transform: translatex(0);
+  transition: 0.3s ease-in-out;
+}

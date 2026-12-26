@@ -1,0 +1,63 @@
+@use "../../scss/main.scss" as *;
+@use "../../scss/theme/theme.scss" as *;
+@use "../../scss/typography/typography.scss" as *;
+
+header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  border-bottom: 1px solid $color--brand-eleven;
+  z-index: 9;
+  backdrop-filter: bluer(10px);
+  background-color: rgba(0,0,0,0.5);
+  .header-title {
+    width: 225px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    .logo {
+      padding: 10px 35px;
+    }
+  }
+  .header-menu {
+    position: sticky;
+    ul {
+      display: flex;
+      color: $color--white;
+      flex: 1;
+      li {
+        list-style: none;
+        display: flex;
+        a {
+          border-right: 1px solid $color--brand-eleven;
+          font-size: 14px;
+          padding: 34px 12px;
+          font-family: "Open Sans", sans-serif;
+          font-weight: 400;
+          letter-spacing: 2.04px;
+          line-height: 17px;
+          text-transform: uppercase;
+        }
+        &:first-child {
+          border-left: 1px solid $color--brand-eleven;
+        }
+      }
+    }
+  }
+  .btn {
+    background-color: $color--brand-two;
+    width: 201px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    a {
+      color: $color--brand-six;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      line-height: 28px;
+      font-family: "Open Sans", sans-serif;
+    }
+  }
+}
